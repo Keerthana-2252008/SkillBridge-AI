@@ -1,0 +1,713 @@
+
+/* =========================================
+   SKILLBRIDGE AI - COMPLETE WEBSITE STYLE
+   Modern, Professional Dashboard Design
+========================================= */
+
+/* =========================================
+   1. GLOBAL SETTINGS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #4f46e5;
+    --primary-dark: #3730a3;
+    --primary-light: #eef2ff;
+
+    --secondary: #7c3aed;
+    --success: #16a34a;
+    --warning: #d97706;
+    --danger: #dc2626;
+
+    --background: #f5f7fb;
+    --surface: #ffffff;
+
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+
+    --border: #e2e8f0;
+
+    --radius-small: 8px;
+    --radius-medium: 14px;
+    --radius-large: 22px;
+
+    --shadow-small: 0 4px 12px rgba(15, 23, 42, 0.05);
+    --shadow-medium: 0 10px 30px rgba(15, 23, 42, 0.08);
+    --shadow-large: 0 20px 50px rgba(15, 23, 42, 0.12);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--background);
+    color: var(--text-primary);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: var(--primary);
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    color: var(--primary-dark);
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--text-primary);
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+}
+
+h2 {
+    font-size: clamp(22px, 3vw, 32px);
+    font-weight: 700;
+}
+
+h3 {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+p {
+    color: var(--text-secondary);
+}
+
+/* =========================================
+   2. NAVIGATION BAR
+========================================= */
+
+nav,
+.navbar,
+header {
+    background: var(--surface);
+}
+
+nav,
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 18px 6%;
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow-small);
+}
+
+nav a,
+.navbar a {
+    color: var(--text-primary);
+    font-weight: 600;
+    margin: 0 10px;
+}
+
+nav a:hover,
+.navbar a:hover {
+    color: var(--primary);
+}
+
+.logo,
+.navbar h2,
+nav h2 {
+    color: var(--primary);
+    font-weight: 800;
+}
+
+/* =========================================
+   3. MAIN DASHBOARD
+========================================= */
+
+main,
+.dashboard,
+.dashboard-container {
+    width: 92%;
+    max-width: 1400px;
+    margin: 35px auto;
+}
+
+.dashboard-header {
+    margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+    margin-bottom: 10px;
+}
+
+.dashboard-header p {
+    font-size: 16px;
+}
+
+/* =========================================
+   4. FEATURE SECTIONS
+========================================= */
+
+.features,
+.feature-container {
+    background: var(--surface);
+    padding: 30px;
+    margin: 30px 0;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-large);
+    box-shadow: var(--shadow-small);
+    transition: box-shadow 0.3s ease;
+}
+
+.features:hover,
+.feature-container:hover {
+    box-shadow: var(--shadow-medium);
+}
+
+.features > h2,
+.feature-container > h2 {
+    margin-bottom: 15px;
+    color: var(--primary-dark);
+}
+
+.features > p,
+.feature-container > p {
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   5. CARDS
+========================================= */
+
+.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-large);
+    padding: 25px;
+    margin: 18px 0;
+    box-shadow: var(--shadow-small);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-medium);
+}
+
+.card h3 {
+    margin-bottom: 12px;
+}
+
+.card p {
+    margin-bottom: 12px;
+}
+
+/* =========================================
+   6. BUTTONS
+========================================= */
+
+button,
+.btn,
+.button {
+    display: inline-block;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(79, 70, 229, 0.18);
+}
+
+button:hover,
+.btn:hover,
+.button:hover {
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.25);
+}
+
+button:active,
+.btn:active,
+.button:active {
+    transform: scale(0.98);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* =========================================
+   7. INPUTS AND FORMS
+========================================= */
+
+form {
+    width: 100%;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px 15px;
+    margin: 8px 0 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    background: white;
+    color: var(--text-primary);
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    transition: border 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.12);
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 5px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* =========================================
+   8. LOGIN AND REGISTER
+========================================= */
+
+.register-container,
+.login-container {
+    width: 90%;
+    max-width: 450px;
+    margin: 70px auto;
+    padding: 35px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    box-shadow: var(--shadow-large);
+}
+
+.register-container h1,
+.login-container h1,
+.register-container h2,
+.login-container h2 {
+    text-align: center;
+    color: var(--primary-dark);
+    margin-bottom: 25px;
+}
+
+.register-container button,
+.login-container button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.register-container p,
+.login-container p {
+    text-align: center;
+    margin-top: 18px;
+}
+
+/* =========================================
+   9. SKILLS SECTION
+========================================= */
+
+#skillsContainer,
+.skills-container,
+#skillsList {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(230px, 1fr)
+    );
+    gap: 20px;
+    margin-top: 25px;
+}
+
+#skillsContainer .card,
+.skills-container .card,
+#skillsList .card {
+    margin: 0;
+}
+
+/* =========================================
+   10. SEARCH AND FILTER
+========================================= */
+
+#searchSkill,
+#skillSearch,
+.search-input {
+    max-width: 500px;
+}
+
+#categoryFilter,
+.category-filter {
+    max-width: 300px;
+}
+
+/* =========================================
+   11. LEARNING PROGRESS
+========================================= */
+
+progress {
+    width: 100%;
+    height: 16px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+progress::-webkit-progress-bar {
+    background: #e2e8f0;
+    border-radius: 10px;
+}
+
+progress::-webkit-progress-value {
+    background: var(--primary);
+    border-radius: 10px;
+}
+
+progress::-moz-progress-bar {
+    background: var(--primary);
+    border-radius: 10px;
+}
+
+/* =========================================
+   12. ROADMAP
+========================================= */
+
+#learningRoadmap {
+    position: relative;
+}
+
+#learningRoadmap .card {
+    border-left: 5px solid var(--primary);
+}
+
+/* =========================================
+   13. CAREER ASSISTANT
+========================================= */
+
+#careerAssistant {
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #f5f3ff
+    );
+}
+
+#careerAssistantForm {
+    margin-top: 20px;
+}
+
+#careerQuestion {
+    min-height: 100px;
+}
+
+#careerAnswer {
+    margin-top: 20px;
+    padding: 20px;
+    background: var(--primary-light);
+    border-radius: var(--radius-medium);
+    border: 1px solid #c7d2fe;
+    color: #3730a3;
+}
+
+/* =========================================
+   14. CAREER READINESS
+========================================= */
+
+#careerReadiness {
+    margin: 35px auto;
+    padding: 30px;
+    background: linear-gradient(
+        135deg,
+        #f8fafc,
+        #eef2ff
+    );
+    border: 1px solid #e0e7ff;
+    border-radius: var(--radius-large);
+}
+
+#careerReadiness > h2 {
+    color: var(--primary-dark);
+    margin-bottom: 12px;
+}
+
+#readinessCareer {
+    max-width: 450px;
+}
+
+#checkReadinessBtn {
+    margin-top: 5px;
+}
+
+#readinessResult {
+    margin-top: 30px;
+}
+
+#careerReadiness .card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-medium);
+}
+
+#careerReadiness .card h2 {
+    color: var(--primary);
+    font-size: 42px;
+}
+
+/* =========================================
+   15. SKILL GRAPH
+========================================= */
+
+#readinessResult > .card > div {
+    max-width: 100%;
+}
+
+#readinessResult ul {
+    list-style: none;
+    padding: 0;
+}
+
+#readinessResult li {
+    padding: 14px;
+    margin-bottom: 10px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: background 0.3s ease;
+}
+
+#readinessResult li:hover {
+    background: #eef2ff;
+}
+
+/* =========================================
+   16. LEARNING RESOURCES
+========================================= */
+
+#learningResources .card,
+#resourcesContainer .card {
+    border-top: 4px solid var(--primary);
+}
+
+#learningResources a,
+#resourcesContainer a {
+    font-weight: 600;
+}
+
+/* =========================================
+   17. CAREER RECOMMENDATIONS
+========================================= */
+
+#careerRecommendations .card {
+    border-top: 4px solid var(--secondary);
+}
+
+/* =========================================
+   18. PROFILE SECTION
+========================================= */
+
+#profileSection,
+.profile-container {
+    background: white;
+    padding: 30px;
+    border-radius: var(--radius-large);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-small);
+}
+
+/* =========================================
+   19. TABLES
+========================================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 14px 18px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+}
+
+th {
+    background: var(--primary-light);
+    color: var(--primary-dark);
+    font-weight: 700;
+}
+
+tr:hover {
+    background: #f8fafc;
+}
+
+/* =========================================
+   20. FOOTER
+========================================= */
+
+footer {
+    padding: 30px 6%;
+    margin-top: 50px;
+    text-align: center;
+    background: #1e1b4b;
+    color: white;
+}
+
+footer p {
+    color: #cbd5e1;
+}
+
+/* =========================================
+   21. ANIMATIONS
+========================================= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.features,
+.feature-container,
+.card {
+    animation: fadeIn 0.5s ease;
+}
+
+/* =========================================
+   22. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+    nav,
+    .navbar {
+        flex-wrap: wrap;
+        padding: 15px 4%;
+    }
+
+    main,
+    .dashboard,
+    .dashboard-container {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .features,
+    .feature-container {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+
+    nav,
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav a,
+    .navbar a {
+        margin: 5px 0;
+    }
+
+    .features,
+    .feature-container {
+        padding: 18px;
+        margin: 20px 0;
+        border-radius: 16px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .register-container,
+    .login-container {
+        margin: 35px auto;
+        padding: 25px;
+    }
+
+    #careerReadiness {
+        padding: 18px;
+        margin: 20px 0;
+    }
+
+    #careerReadiness .card {
+        padding: 18px;
+    }
+
+    #careerReadiness .card h2 {
+        font-size: 34px;
+    }
+
+    button,
+    .btn,
+    .button {
+        max-width: 100%;
+    }
+}
+
+/* =========================================
+   23. ACCESSIBILITY
+========================================= */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #a5b4fc;
+    outline-offset: 3px;
+}

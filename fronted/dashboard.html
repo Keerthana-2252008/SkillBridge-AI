@@ -1,0 +1,367 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard - SkillBridge AI</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="navigation.css">
+</head>
+
+<body class="dashboard-page">
+
+    <!-- Mobile Menu Button -->
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+        ☰
+    </button>
+
+    <!-- Sidebar -->
+    <aside class="dashboard-sidebar" id="dashboardSidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-icon">S</div>
+
+            <div>
+                <h2>SkillBridge AI</h2>
+                <p>Learn. Grow. Achieve.</p>
+            </div>
+        </div>
+
+        <div class="sidebar-label">MAIN MENU</div>
+
+        <nav class="sidebar-navigation">
+
+            <a href="#summary" class="sidebar-link active">
+                <span>▦</span>
+                Dashboard
+            </a>
+
+            <a href="#skills" class="sidebar-link">
+                <span>✧</span>
+                My Skills
+            </a>
+
+            <a href="#addSkill" class="sidebar-link">
+                <span>＋</span>
+                Add Skill
+            </a>
+
+            <a href="#addProgress" class="sidebar-link">
+                <span>↗</span>
+                Update Progress
+            </a>
+
+            <a href="#progress" class="sidebar-link">
+                <span>▤</span>
+                My Progress
+            </a>
+
+            <a href="#learningRoadmap" class="sidebar-link">
+                <span>◎</span>
+                Learning Roadmap
+            </a>
+
+            <a href="#careerAssistant" class="sidebar-link">
+                <span>✦</span>
+                Career Assistant
+            </a>
+
+            <a href="#careerReadiness" class="sidebar-link">
+                <span>✓</span>
+                Career Readiness
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <div class="sidebar-tip">
+                <span>💡</span>
+                <h4>Keep learning!</h4>
+                <p>
+                    Small progress every day leads to big achievements.
+                </p>
+            </div>
+
+            <button class="sidebar-logout" id="logoutButton">
+                <span>↪</span>
+                Logout
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- Sidebar Overlay for Mobile -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+
+        <!-- Welcome Section -->
+        <section class="dashboard-hero">
+
+            <div>
+                <p class="hero-label">YOUR LEARNING SPACE</p>
+
+                <h1 id="welcomeMessage">
+                    Welcome to Your Dashboard!
+                </h1>
+
+                <p>
+                    Learn new skills, explore opportunities
+                    and track your learning progress.
+                </p>
+            </div>
+
+            <div class="hero-decoration">
+                <span>🚀</span>
+            </div>
+
+        </section>
+
+        <!-- Dashboard Summary -->
+        <section id="summary" class="features dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">OVERVIEW</p>
+                    <h2>My Learning Summary</h2>
+                </div>
+            </div>
+
+            <div class="feature-container">
+
+                <div class="card summary-card">
+                    <div class="summary-icon">📚</div>
+                    <h3>Total Skills</h3>
+                    <h2 id="totalSkills">0</h2>
+                </div>
+
+                <div class="card summary-card">
+                    <div class="summary-icon">📈</div>
+                    <h3>Progress Records</h3>
+                    <h2 id="totalProgress">0</h2>
+                </div>
+
+                <div class="card summary-card">
+                    <div class="summary-icon">🏆</div>
+                    <h3>Completed Records</h3>
+                    <h2 id="completedProgress">0</h2>
+                </div>
+
+                <div class="card summary-card">
+                    <div class="summary-icon">🎯</div>
+                    <h3>Average Progress</h3>
+                    <h2 id="averageProgress">0%</h2>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- My Career Goal -->
+        <section id="dashboardCareer" class="features dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">YOUR FUTURE</p>
+                    <h2>My Career Goal</h2>
+                </div>
+            </div>
+
+            <div class="card career-goal-card">
+
+                <div class="summary-icon">🎯</div>
+
+                <h3>Your Selected Career</h3>
+
+                <h2 id="dashboardCareerGoal">
+                    Loading career goal...
+                </h2>
+
+                <p id="careerGoalMessage">
+                    Fetching your saved career goal.
+                </p>
+
+                <a href="profile.html" class="career-goal-link">
+                    Update Career Goal
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Available Skills -->
+        <section id="skills" class="features dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">EXPLORE</p>
+                    <h2>Available Skills</h2>
+                </div>
+            </div>
+
+            <div class="skill-search-container">
+
+                <input
+                    type="text"
+                    id="skillSearch"
+                    placeholder="Search skills by name..."
+                >
+
+                <select id="categoryFilter">
+                    <option value="">All Categories</option>
+                </select>
+
+            </div>
+
+            <div class="feature-container" id="skillsContainer">
+                <p>Loading skills...</p>
+            </div>
+
+        </section>
+
+        <!-- Add New Skill -->
+        <section id="addSkill" class="register-container dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">BUILD YOUR PROFILE</p>
+                    <h2>Add a New Skill</h2>
+                </div>
+            </div>
+
+            <form id="addSkillForm">
+
+                <label for="skillName">Skill Name</label>
+
+                <input
+                    type="text"
+                    id="skillName"
+                    placeholder="Enter skill name"
+                    required
+                >
+
+                <label for="description">Description</label>
+
+                <input
+                    type="text"
+                    id="description"
+                    placeholder="Enter description"
+                    required
+                >
+
+                <label for="category">Category</label>
+
+                <input
+                    type="text"
+                    id="category"
+                    placeholder="Enter category"
+                    required
+                >
+
+                <button type="submit">Add Skill</button>
+
+            </form>
+
+            <p id="skillMessage"></p>
+
+        </section>
+
+        <!-- Add Learning Progress -->
+        <section id="addProgress" class="register-container dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">TRACK YOUR GROWTH</p>
+                    <h2>Update Learning Progress</h2>
+                </div>
+            </div>
+
+            <form id="addProgressForm">
+
+                <label for="userId">User ID</label>
+
+                <input
+                    type="number"
+                    id="userId"
+                    placeholder="User ID"
+                    min="1"
+                    readonly
+                    required
+                >
+
+                <label for="progressSkillId">Select Skill</label>
+
+                <select id="progressSkillId" required>
+                    <option value="">Select a skill</option>
+                </select>
+
+                <label for="progressValue">Progress Percentage</label>
+
+                <input
+                    type="number"
+                    id="progressValue"
+                    placeholder="Enter percentage"
+                    min="0"
+                    max="100"
+                    required
+                >
+
+                <label for="progressStatus">Status</label>
+
+                <select id="progressStatus" required>
+                    <option value="">Select status</option>
+                    <option value="Not Started">Not Started</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Completed">Completed</option>
+                </select>
+
+                <button type="submit">Save Progress</button>
+
+            </form>
+
+            <p id="progressMessage"></p>
+
+        </section>
+
+        <!-- My Learning Progress -->
+        <section id="progress" class="features dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">YOUR JOURNEY</p>
+                    <h2>My Learning Progress</h2>
+                </div>
+            </div>
+
+            <div class="feature-container" id="progressContainer">
+                <p>Loading progress...</p>
+            </div>
+
+        </section>
+
+        <!-- Existing JavaScript Files -->
+        <script src="dashboard.js"></script>
+        <script src="resources.js"></script>
+        <script src="recommendations.js"></script>
+        <script src="roadmap.js"></script>
+        <script src="careerAssistant.js"></script>
+        <script src="careerReadiness.js"></script>
+        <script src="profile.js"></script>
+
+        <!-- Career Goal Dashboard Script -->
+        <script src="careerGoalDashboard.js"></script>
+
+        <!-- Navigation Script -->
+        <script src="navigation.js"></script>
+
+    </main>
+
+</body>
+</html>
