@@ -1,5 +1,5 @@
 
-const API = "https://skillbridge-ai-1-qjch.onrender.com";
+const API = "https://skillbridge-ai-j24z.onrender.com";
 
 // =================================
 // 1. CHECK ADMIN LOGIN

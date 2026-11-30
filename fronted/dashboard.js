@@ -10,7 +10,7 @@ if (!loggedInUser) {
     window.location.replace("login.html");
 }
 
-const API = "https://skillbridge-ai-1-qjch.onrender.com";
+const API = "https://skillbridge-ai-j24z.onrender.com";
 const user = JSON.parse(loggedInUser);
 
 // =================================

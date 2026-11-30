@@ -15,7 +15,7 @@
 
     const user = JSON.parse(loggedInUserData);
 
-    const API ="https://skillbridge-ai-1-qjch.onrender.com";
+    const API ="https://skillbridge-ai-j24z.onrender.com";
 
     // =================================
     // 2. LOAD CAREER GOAL

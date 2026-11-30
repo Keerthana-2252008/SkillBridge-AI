@@ -14,7 +14,7 @@
 
     const profileUser = JSON.parse(profileUserData);
 
-    const API = "https://skillbridge-ai-1-qjch.onrender.com";
+    const API = "https://skillbridge-ai-j24z.onrender.com";
 
     if (!profileUser.access_token) {
         alert("Your session has expired. Please login again.");
