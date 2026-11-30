@@ -10,7 +10,7 @@ if (!loggedInUser) {
     window.location.replace("login.html");
 }
 
-const API = "http://127.0.0.1:5000";
+const API = "https://skillbridge-ai-1-qjch.onrender.com";
 const user = JSON.parse(loggedInUser);
 
 // =================================
